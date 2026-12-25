@@ -1,4 +1,6 @@
-![DaDocs — Garden notes with a new watering reminder and the two weekend headings.](lab/media/banner.png)
+![DaDocs · Research preview. A writer reviews suggested changes in a quarterly update on the page.](lab/media/banner.png)
+
+*The developer build supports local paragraph edits and renaming. The agent review shown here is a design reference.*
 
 # DaDocs
 
