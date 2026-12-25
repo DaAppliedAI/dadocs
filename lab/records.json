@@ -59,7 +59,7 @@
     "title": "DaDocs developer edition",
     "summary": "DaDocs is a document editor for developers working with paginated rich text. The example lets you change a paragraph, inspect its neighbours and reopen the document.",
     "credit": "Aly Dawlad · Da Applied AI Lab",
-    "revision": 2,
+    "revision": 3,
     "version": "0.1.0",
     "source": "https://github.com/DaAppliedAI/dadocs/releases/tag/v0.1.0",
     "repository": "https://github.com/DaAppliedAI/dadocs",
@@ -74,8 +74,11 @@
     "use": "Build the tagged source using Node 24 and the instructions in README.md. Open Garden notes. Read the paragraph starting with “Plants need water.” Notice the two headings below it, Saturday and Sunday. Double-click the first paragraph. Put the cursor after “first.” and add a space followed by “Water on Sunday.” Click outside the paragraph.",
     "limits": "Open the same URL in a fresh profile. The original paragraph appears without the added sentence. Return to the original profile to find the edited text. This source edition targets desktop browsers. Da Environment installation and native macOS distribution are untested.",
     "evidence": "The opening paragraph kept “Water on Sunday.” after reload. The Saturday heading and the instruction to move the watering cans were still present. Tested on a synthetic fixture in Chromium on macOS. See docs/capability.md at this version for the procedure and expected failure.",
-    "prior": "https://github.com/DaAppliedAI/dadocs/blob/8df4d5af1d423771d959b5d39de96112714c4895/lab/records.json",
-    "change": "First regular developer source release with new preview artwork and citation metadata. The browser example is unchanged.",
-    "published": "2026-12-25"
+    "prior": "https://github.com/DaAppliedAI/dadocs/blob/d69a0744ef1923a12009c3220a648068604cd962/lab/records.json",
+    "change": "Link the verified Zenodo deposit for version 0.1.0. The tagged software and release files are unchanged.",
+    "published": "2026-12-25",
+    "doi": "10.5281/zenodo.25620107",
+    "archive": "https://zenodo.org/records/25620107",
+    "archived": "2026-12-25"
   }
 ]
