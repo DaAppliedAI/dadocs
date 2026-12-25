@@ -6,9 +6,11 @@
 
 `revise-a-paragraph` · A volunteer coordinator
 
-Open Garden notes. Read the paragraph starting with “Plants need water.” Notice the two headings below it, Saturday and Sunday.
+**Starting point.** Open Garden notes. Read the paragraph starting with “Plants need water.” Notice the two headings below it, Saturday and Sunday.
 
-Open Garden notes. Read the paragraph starting with “Plants need water.” Notice the two headings below it, Saturday and Sunday. Double-click the first paragraph. Put the cursor after “first.” and add a space followed by “Water on Sunday.” Click outside the paragraph. Reload the document. Read the end of the opening paragraph, then check that Saturday, Sunday and the instruction to move the watering cans are still there.
+**Check.** Double-click the first paragraph. Put the cursor after “first.” and add a space followed by “Water on Sunday.” Click outside the paragraph. Reload the document. Read the end of the opening paragraph, then check that Saturday, Sunday and the instruction to move the watering cans are still there.
+
+**Expected result.** The opening paragraph kept “Water on Sunday.” after reload. The Saturday heading and the instruction to move the watering cans were still present.
 
 The sample stays in this browser profile. This walkthrough covers a local paragraph edit. It does not demonstrate collaborative editing or document import.
 
@@ -16,9 +18,11 @@ The sample stays in this browser profile. This walkthrough covers a local paragr
 
 `rename-a-document` · A volunteer coordinator
 
-Select the document title at the top left.
+**Starting point.** Select the document title at the top left.
 
-Compare the renamed title and the paragraph under Saturday after reloading.
+**Check.** Compare the renamed title and the paragraph under Saturday after reloading.
+
+**Expected result.** Type “East Gate · Saturday”, press Enter and reload. The new title appears above the original Garden notes heading.
 
 The title identifies the sample in the editor. It does not rename a file on the Mac.
 
@@ -26,9 +30,11 @@ The title identifies the sample in the editor. It does not rename a file on the 
 
 `reopen-local-edit` · A person editing a local sample
 
-One editable sample, a known value, a working browser storage area and a second value to save.
+**Starting point.** One editable sample, a known value, a working browser storage area and a second value to save.
 
-Record the file ID, update one value and finish editing. Reload from the same origin and profile. Compare the ID, edited value and a neighbouring value. Repeat on a fresh profile and verify that the original sample opens.
+**Check.** Record the file ID, update one value and finish editing. Reload from the same origin and profile. Compare the ID, edited value and a neighbouring value. Repeat on a fresh profile and verify that the original sample opens.
+
+**Expected result.** The same file opens with the changed value and the other sample content intact.
 
 A different browser profile or origin has its own storage. Removing the site data discards the local copy. No remote synchronisation is implied.
 
