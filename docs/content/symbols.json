@@ -1,0 +1,17 @@
+[
+  {
+    "page": "dadocs.start.en",
+    "icon": "book-bookmark",
+    "label": "Edit a paragraph"
+  },
+  {
+    "page": "dadocs.storage.en",
+    "icon": "archive-check",
+    "label": "Saved changes"
+  },
+  {
+    "page": "dadocs.build.en",
+    "icon": "checklist",
+    "label": "Build and test"
+  }
+]

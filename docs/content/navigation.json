@@ -1,0 +1,32 @@
+[
+  {
+    "collection": "dadocs",
+    "id": "start",
+    "lang": "en",
+    "label": "DaDocs",
+    "owner": "Da Applied AI Lab",
+    "tab": "DaDocs",
+    "group": "First steps",
+    "layout": "guide"
+  },
+  {
+    "collection": "dadocs",
+    "id": "storage",
+    "lang": "en",
+    "label": "DaDocs",
+    "owner": "Da Applied AI Lab",
+    "tab": "DaDocs",
+    "group": "First steps",
+    "layout": "guide"
+  },
+  {
+    "collection": "dadocs",
+    "id": "build",
+    "lang": "en",
+    "label": "DaDocs",
+    "owner": "Da Applied AI Lab",
+    "tab": "DaDocs",
+    "group": "Contribute",
+    "layout": "guide"
+  }
+]
