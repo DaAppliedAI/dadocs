@@ -1,6 +1,6 @@
 # DaDocs capability checks
 
-**Objective.** Add a reminder to the opening paragraph. Check the result with a synthetic fixture and repeat it after reloading. This is an implementation check for 0.1.0-dev.1. It makes no claim about user outcomes.
+**Objective.** Add a reminder to the opening paragraph. Check the result with a synthetic fixture and repeat it after reloading. This is an implementation check for 0.1.0. It makes no claim about user outcomes.
 
 ## Revise one paragraph in place
 

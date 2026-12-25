@@ -1,14 +1,14 @@
-![DaDocs · Research preview. A writer reviews suggested changes in a quarterly update on the page.](lab/media/banner.png)
+![DaDocs · Research preview. A blue bookmark marks a Spring Market invitation where an agent suggests a shorter sentence.](lab/media/banner.png)
 
-*The developer build supports local paragraph edits and renaming. The agent review shown here is a design reference.*
+*Edit and rename a document locally. The agent suggestions in the poster illustrate the design.*
 
 # DaDocs
 
 DaDocs is a document editor for developers working with paginated rich text. The example lets you change a paragraph, inspect its neighbours and reopen the document.
 
-[Source version 0.1.0-dev.1](https://github.com/DaAppliedAI/dadocs/releases/tag/v0.1.0-dev.1) · [Capabilities](docs/capability.md) · [Lab records](lab/records.json) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
+[Source version 0.1.0](https://github.com/DaAppliedAI/dadocs/releases/tag/v0.1.0) · [Capabilities](docs/capability.md) · [Lab records](lab/records.json) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
 
-[Application checks](https://github.com/DaAppliedAI/dadocs/actions/workflows/app-check.yml) · [Lab preflight](https://github.com/DaAppliedAI/dadocs/actions/workflows/lab-check.yml) · [Checksums](https://github.com/DaAppliedAI/dadocs/releases/download/v0.1.0-dev.1/SHA256SUMS) · [Posters](lab/media/)
+[Application checks](https://github.com/DaAppliedAI/dadocs/actions/workflows/app-check.yml) · [Lab preflight](https://github.com/DaAppliedAI/dadocs/actions/workflows/lab-check.yml) · [Checksums](https://github.com/DaAppliedAI/dadocs/releases/download/v0.1.0/SHA256SUMS) · [Posters](lab/media/)
 
 ## Build locally
 

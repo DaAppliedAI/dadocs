@@ -1,4 +1,4 @@
-# DaDocs 0.1.0-dev.1
+# DaDocs 0.1.0
 
 DaDocs is a document editor for developers working with paginated rich text. The example lets you change a paragraph, inspect its neighbours and reopen the document.
 

@@ -7,7 +7,9 @@ authors:
     family-names: "Dawlad"
     affiliation: "Da Applied AI Lab"
     website: "https://github.com/alydawlad"
-version: "0.1.0-dev.1"
+version: "0.1.0"
 repository-code: "https://github.com/DaAppliedAI/dadocs"
 license: MIT
-url: "https://github.com/DaAppliedAI/dadocs/releases/tag/v0.1.0-dev.1"
+url: "https://github.com/DaAppliedAI/dadocs/releases/tag/v0.1.0"
+date-released: 2026-12-25
+abstract: "DaDocs is a document editor for developers working with paginated rich text. The example lets you change a paragraph, inspect its neighbours and reopen the document."
